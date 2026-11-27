@@ -31,21 +31,34 @@ I'm a software development student from Colombia, interested in technology, web 
 
 <!-- TECHNOLOGIES -->
 
+
 ## ✦ 02 — Tech stack
 
 <div align="center">
 
-### Languages
+<i>The tools behind the journey.</i>
 
-<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark"/>
+<br/>
 
-### Database
+<h4>✧ FRONTEND ✧</h4>
 
-<img src="https://skillicons.dev/icons?i=mysql&theme=dark"/>
+<img src="https://img.shields.io/badge/HTML5-21152F?style=for-the-badge&logo=html5&logoColor=C395FF"/>
+<img src="https://img.shields.io/badge/CSS3-21152F?style=for-the-badge&logo=css&logoColor=C395FF"/>
+<img src="https://img.shields.io/badge/JavaScript-21152F?style=for-the-badge&logo=javascript&logoColor=C395FF"/>
 
-### Development tools
+<h4>✧ DATABASE ✧</h4>
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark"/>
+<img src="https://img.shields.io/badge/MySQL-21152F?style=for-the-badge&logo=mysql&logoColor=C395FF"/>
+
+<h4>✧ DEVELOPMENT TOOLS ✧</h4>
+
+<img src="https://img.shields.io/badge/Git-21152F?style=for-the-badge&logo=git&logoColor=C395FF"/>
+<img src="https://img.shields.io/badge/GitHub-21152F?style=for-the-badge&logo=github&logoColor=C395FF"/>
+<img src="https://img.shields.io/badge/VS_Code-21152F?style=for-the-badge&logoColor=C395FF"/>
+
+<br/><br/>
+
+✧ ───────────── ✦ ───────────── ✧
 
 </div>
 
