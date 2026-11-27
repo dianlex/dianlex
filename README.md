@@ -93,28 +93,23 @@ I'm a software development student from Colombia, interested in technology, web 
 
 <!-- ACTIVITY -->
 
+
 ## ✦ 05 — Contribution activity
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=dianlex&bg_color=09090D&color=C395FF&line=9747FF&point=FFFFFF&hide_border=true&area=true"/>
+<img src="https://raw.githubusercontent.com/dianlex/dianlex/output/github-snake.svg" width="100%" alt="Contribution snake"/>
+
+<sub>One contribution at a time.</sub>
 
 </div>
 
 ---
 
-<!-- FOOTER -->
-
 <div align="center">
 
-✧ ─────────────── ✧ ─────────────── ✧
-
-### *The journey is far from over.*
-
-<sub>CODE · ANIME · GAMES · CREATIVITY</sub>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090D,100:9747FF&height=100&section=footer" width="100%"/>
+<img src="./frieren-footer.png" width="100%" alt="Until we meet again"/>
 
 </div>
+
+
