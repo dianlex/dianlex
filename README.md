@@ -51,22 +51,29 @@ I'm a software development student from Colombia, interested in technology, web 
 
 ---
 
-<!-- PROJECTS -->
 
-## ✦ 03 — Projects
+## ✦ 03 — Featured projects
 
 <div align="center">
 
-| Repository | Description |
-| :--- | :--- |
-| [Hospital](https://github.com/dianlex/Hospital) | Hospital project |
-| [Gestión de citas](https://github.com/dianlex/gesti-ncitas) | Appointment management |
+<a href="https://github.com/dianlex/Hospital">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=dianlex&repo=Hospital&bg_color=100D18&title_color=C395FF&text_color=FFFFFF&icon_color=9747FF&border_color=74449C&border_radius=12" alt="Hospital"/>
+</a>
+
+<a href="https://github.com/dianlex/gesti-ncitas">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=dianlex&repo=gesti-ncitas&bg_color=100D18&title_color=C395FF&text_color=FFFFFF&icon_color=9747FF&border_color=74449C&border_radius=12" alt="Gestion de citas"/>
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/dianlex?tab=repositories">
+  <img src="https://img.shields.io/badge/Explore_all_repositories-21142F?style=for-the-badge&logo=github&logoColor=C395FF"/>
+</a>
 
 </div>
 
 ---
 
-<!-- STATISTICS -->
 
 ## ✦ 04 — GitHub statistics
 
